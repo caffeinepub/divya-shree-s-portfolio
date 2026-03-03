@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Portfolio website for Divya Shree S — a pink-themed personal portfolio with resume download button at the top and copyright in her name, showcasing her CS student profile, skills, projects, education, and contact info.",
+  "architectural_notes": [
+    "Pink color theme throughout the layout",
+    "Resume download button prominently placed at the top",
+    "Copyright footer: © Divya Shree S"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Soft abstract pink gradient background with subtle floral or geometric patterns for a hero banner section (hero-bg.dim_1440x600.png)\n- Circular avatar placeholder with stylized initials 'DS' on a rose-pink gradient background with a light floral accent (avatar-placeholder.dim_200x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-fully-static-single-page-portfolio-website-with-a-pink-color-palette-as-the-primary-visual-theme-the-design-should-use-shades-of-pink-soft-blush-to-vivid-rose-for-backgrounds-accents-buttons-and-section-dividers-with-clean-white-or-off-white-cards-for-content-and-elegant-typography-the-layout-should-be-modern-and-feminine-yet-professional-with-smooth-scroll-navigation",
+      "title": "Create a fully static single-page portfolio website with a pink color palette as the primary visual theme. The design should use shades of pink (soft blush to vivid rose) for backgrounds, accents, buttons, and section dividers, with clean white or off-white cards for content, and elegant typography. The layout should be modern and feminine yet professional, with smooth scroll navigation.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-sticky-top-navigation-bar-containing-the-name-divya-shree-s-as-a-logo-brand-and-a-prominent-download-resume-button-the-download-button-should-trigger-a-download-of-a-resume-pdf-file-placed-at-frontend-public-assets-divya-shree-resume-pdf-navigation-links-should-smooth-scroll-to-page-sections",
+      "title": "Add a sticky top navigation bar containing the name 'DIVYA SHREE S' as a logo/brand and a prominent 'Download Resume' button. The download button should trigger a download of a resume PDF file placed at frontend/public/assets/Divya_Shree_Resume.pdf. Navigation links should smooth-scroll to page sections.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-hero-section-at-the-top-of-the-page-displaying-full-name-divya-shree-s-title-computer-science-student-aspiring-software-developer-and-location-madurai-india-include-contact-links-for-phone-91-6382992529-email-dshree336-gmail-com-linkedin-linkedin-com-in-divyashree-and-github-github-com-divyashree-as-styled-icon-link-pills",
+      "title": "Create a Hero section at the top of the page displaying: full name 'DIVYA SHREE S', title 'Computer Science Student | Aspiring Software Developer', and location 'Madurai, India'. Include contact links for Phone (+91 6382992529), Email (dshree336@gmail.com), LinkedIn (linkedin.com/in/divyashree), and GitHub (github.com/divyashree) as styled icon-link pills.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-professional-summary-section-displaying-the-paragraph-motivated-and-detail-oriented-computer-science-student-with-strong-foundation-in-programming-database-management-systems-data-structures-and-operating-systems-proficient-in-python-and-java-with-hands-on-academic-project-experience-seeking-an-entry-level-opportunity-to-apply-technical-skills-in-a-growth-oriented-organization",
+      "title": "Create a 'Professional Summary' section displaying the paragraph: 'Motivated and detail-oriented Computer Science student with strong foundation in programming, database management systems, data structures, and operating systems. Proficient in Python and Java with hands-on academic project experience. Seeking an entry-level opportunity to apply technical skills in a growth-oriented organization.'",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-education-section-listing-three-entries-as-styled-cards-1-bachelor-of-computer-science-srm-college-of-engineering-and-technology-2024-2028-cgpa-8-5-2-higher-secondary-education-mahatma-montessori-school-2019-2024-90-3-secondary-school-education-mahatma-montessori-school-87",
+      "title": "Create an 'Education' section listing three entries as styled cards: (1) Bachelor of Computer Science, SRM College of Engineering and Technology, 2024–2028, CGPA: 8.5; (2) Higher Secondary Education, Mahatma Montessori School, 2019–2024, 90%; (3) Secondary School Education, Mahatma Montessori School, 87%.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-technical-skills-section-displaying-skills-grouped-into-categories-using-styled-badge-pill-components-programming-languages-python-java-database-mysql-basic-core-concepts-data-structures-operating-systems-dbms-tools-git-vs-code-and-soft-skills-communication-leadership-teamwork-adaptability-quick-learning",
+      "title": "Create a 'Technical Skills' section displaying skills grouped into categories using styled badge/pill components: Programming Languages (Python, Java), Database (MySQL – Basic), Core Concepts (Data Structures, Operating Systems, DBMS), Tools (Git, VS Code), and Soft Skills (Communication, Leadership, Teamwork, Adaptability, Quick Learning).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-academic-projects-section-with-two-project-cards-1-student-management-system-python-developed-application-to-manage-student-records-with-crud-operations-2-database-mini-project-sql-designed-simple-database-system-implementing-insertion-retrieval-update-and-deletion-queries",
+      "title": "Create an 'Academic Projects' section with two project cards: (1) Student Management System (Python) — 'Developed application to manage student records with CRUD operations.'; (2) Database Mini Project (SQL) — 'Designed simple database system implementing insertion, retrieval, update, and deletion queries.'",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-certifications-achievements-section-listing-certifications-certification-in-python-programming-achievements-participated-in-technical-symposiums-and-coding-contests-active-participant-in-mock-interviews-and-group-discussions",
+      "title": "Create a 'Certifications & Achievements' section listing: Certifications — 'Certification in Python Programming'; Achievements — 'Participated in technical symposiums and coding contests', 'Active participant in mock interviews and group discussions'.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-languages-section-displaying-english-and-tamil-as-language-badges",
+      "title": "Create a 'Languages' section displaying: English and Tamil as language badges.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-footer-at-the-bottom-of-the-page-with-copyright-text-2024-divya-shree-s-all-rights-reserved-styled-in-the-pink-theme",
+      "title": "Add a footer at the bottom of the page with copyright text: '© 2024 Divya Shree S. All rights reserved.' styled in the pink theme.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-render-a-hero-background-illustration-or-decorative-image-for-the-portfolio-s-hero-section-using-a-soft-pink-gradient-abstract-design-and-a-circular-avatar-placeholder-graphic-with-initials-ds-on-a-rose-pink-background-use-these-as-static-assets-in-frontend-public-assets-generated",
+      "title": "Generate and render a hero background illustration or decorative image for the portfolio's hero section, using a soft pink gradient abstract design, and a circular avatar placeholder graphic with initials 'DS' on a rose-pink background. Use these as static assets in frontend/public/assets/generated/.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [],
+  "gameProjectType": "none",
+  "projectName": "Divya Shree S Portfolio",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

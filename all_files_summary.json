@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as a placeholder backend with no logic implemented.",
+  "feature_evidence.json": "Feature evidence report mapping portfolio features (theme, navigation, hero, summary, etc.) to their implementing files, components, and test IDs with confidence levels.",
+  "frontend-file-summaries.txt": "JSON map of frontend source files to one-sentence descriptions summarizing each component's purpose in the portfolio.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH CSS custom properties for light and dark color themes used across the app.",
+  "frontend/index.html": "HTML entry point for the React app, mounting the root div and loading the main TSX module for the Divya Shree S Portfolio.",
+  "frontend/src/App.tsx": "Root React component that assembles the full single-page portfolio by composing Navigation, HeroSection, and all content section components in order.",
+  "frontend/src/components/AcademicProjects.tsx": "Renders two academic project cards (Student Management System and Database Mini Project) with title, tech badge, description, and decorative icon.",
+  "frontend/src/components/CertificationsAchievements.tsx": "Two-column section displaying a Python certification and two achievements as styled pink gradient list items with icon badges.",
+  "frontend/src/components/EducationSection.tsx": "Displays three education entries (Bachelor's, Higher Secondary, Secondary) as responsive cards with institution, period, score, and a current-status badge.",
+  "frontend/src/components/Footer.tsx": "Pink gradient footer showing dynamic copyright year, Divya Shree S attribution, and a caffeine.ai built-with link with UTM tracking.",
+  "frontend/src/components/HeroSection.tsx": "Renders the hero/about section with an avatar, name, title, location badge, and contact links (phone, email, LinkedIn, GitHub) using a pink gradient background with decorative elements.",
+  "frontend/src/components/LanguagesSection.tsx": "Displays a languages section listing English and Tamil with their proficiency levels and flag emojis as styled cards.",
+  "frontend/src/components/Navigation.tsx": "Sticky top navigation bar with smooth-scroll links, a resume download button, and a responsive mobile hamburger menu.",
+  "frontend/src/components/ProfessionalSummary.tsx": "Renders a professional summary section with a decorative quote block describing the candidate's CS background and career objective.",
+  "frontend/src/components/TechnicalSkills.tsx": "Displays categorized technical and soft skills (languages, database, core concepts, tools, soft skills) as a responsive grid of pill-tagged cards.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor using React Query, returning an authenticated or anonymous actor based on the current Internet Identity, and invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an Internet Identity authentication context and provider, managing AuthClient creation, login/logout flows, identity persistence, and exposing status flags via a React context hook.",
+  "frontend/src/index.css": "Global stylesheet importing Google Fonts and defining Tailwind base/utility layers with a pink OKLCH color palette, custom gradients, and hover card animations.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped with React Query's QueryClientProvider and the InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration for the frontend, extending the default theme with custom fonts (Inter, Playfair Display), oklch-based color tokens for UI components, and pink/rose color scales. Includes plugins for typography, container queries, and animations, with dark mode via class strategy.",
+  "project_state.json": "Tracks the current state of the portfolio website project for Divya Shree S, including schema version, architectural notes (pink theme, resume download, copyright), image requirements, and a list of existing implemented features with their IDs and requirement references."
+}

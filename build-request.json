@@ -1,0 +1,219 @@
+{
+  "kind": "build_request",
+  "title": "Pink-themed personal portfolio website for Divya Shree S",
+  "projectName": "Divya Shree Portfolio",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a fully static single-page portfolio website with a pink color palette as the primary visual theme. The design should use shades of pink (soft blush to vivid rose) for backgrounds, accents, buttons, and section dividers, with clean white or off-white cards for content, and elegant typography. The layout should be modern and feminine yet professional, with smooth scroll navigation.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Make a pink layout portfolio website for me"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The page renders with a consistent pink color scheme throughout all sections.",
+        "Typography is clean and readable with good contrast against pink backgrounds.",
+        "The layout is responsive and looks good on both desktop and mobile viewports."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add a sticky top navigation bar containing the name 'DIVYA SHREE S' as a logo/brand and a prominent 'Download Resume' button. The download button should trigger a download of a resume PDF file placed at frontend/public/assets/Divya_Shree_Resume.pdf. Navigation links should smooth-scroll to page sections.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "resume download button at top"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A 'Download Resume' button is visible in the top navigation bar.",
+        "Clicking the button initiates a file download of the resume PDF.",
+        "The nav bar is sticky and remains visible on scroll."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a Hero section at the top of the page displaying: full name 'DIVYA SHREE S', title 'Computer Science Student | Aspiring Software Developer', and location 'Madurai, India'. Include contact links for Phone (+91 6382992529), Email (dshree336@gmail.com), LinkedIn (linkedin.com/in/divyashree), and GitHub (github.com/divyashree) as styled icon-link pills.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "DIVYA SHREE S",
+          "Computer Science Student | Aspiring Software Developer",
+          "Madurai, India"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays the full name, title, and location prominently.",
+        "All four contact links (phone, email, LinkedIn, GitHub) are rendered as clickable links.",
+        "Email link uses mailto: and GitHub/LinkedIn links open in a new tab."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a 'Professional Summary' section displaying the paragraph: 'Motivated and detail-oriented Computer Science student with strong foundation in programming, database management systems, data structures, and operating systems. Proficient in Python and Java with hands-on academic project experience. Seeking an entry-level opportunity to apply technical skills in a growth-oriented organization.'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "PROFESSIONAL SUMMARY"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Professional Summary section is visible on the page with the correct text.",
+        "Section has a clearly labeled heading."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create an 'Education' section listing three entries as styled cards: (1) Bachelor of Computer Science, SRM College of Engineering and Technology, 2024–2028, CGPA: 8.5; (2) Higher Secondary Education, Mahatma Montessori School, 2019–2024, 90%; (3) Secondary School Education, Mahatma Montessori School, 87%.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "EDUCATION"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All three education entries are displayed with institution name, degree/level, years, and score.",
+        "Entries are visually distinct as cards or timeline items."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a 'Technical Skills' section displaying skills grouped into categories using styled badge/pill components: Programming Languages (Python, Java), Database (MySQL – Basic), Core Concepts (Data Structures, Operating Systems, DBMS), Tools (Git, VS Code), and Soft Skills (Communication, Leadership, Teamwork, Adaptability, Quick Learning).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "TECHNICAL SKILLS"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Skills are grouped by category with visible category labels.",
+        "Each skill is displayed as a styled badge or pill in pink/rose tones.",
+        "All listed skills appear on the page."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create an 'Academic Projects' section with two project cards: (1) Student Management System (Python) — 'Developed application to manage student records with CRUD operations.'; (2) Database Mini Project (SQL) — 'Designed simple database system implementing insertion, retrieval, update, and deletion queries.'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "ACADEMIC PROJECTS"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Both project cards are displayed with title, technology tag, and description.",
+        "Cards have a visually appealing style consistent with the pink theme."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create a 'Certifications & Achievements' section listing: Certifications — 'Certification in Python Programming'; Achievements — 'Participated in technical symposiums and coding contests', 'Active participant in mock interviews and group discussions'.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "CERTIFICATIONS",
+          "ACHIEVEMENTS"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Certifications and Achievements are both displayed in this section.",
+        "Each entry is clearly labeled and readable."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Create a 'Languages' section displaying: English and Tamil as language badges.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "LANGUAGES",
+          "English, Tamil"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Both languages (English and Tamil) are shown as styled badges."
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Add a footer at the bottom of the page with copyright text: '© 2024 Divya Shree S. All rights reserved.' styled in the pink theme.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "add copyright as my name"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer is visible at the bottom of the page.",
+        "Copyright text reads '© 2024 Divya Shree S. All rights reserved.' (or current year).",
+        "Footer matches the overall pink theme."
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Generate and render a hero background illustration or decorative image for the portfolio's hero section, using a soft pink gradient abstract design, and a circular avatar placeholder graphic with initials 'DS' on a rose-pink background. Use these as static assets in frontend/public/assets/generated/.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays the background or avatar illustration.",
+        "Images are served from frontend/public/assets/generated/ as static assets.",
+        "Images visually complement the pink theme."
+      ]
+    }
+  ],
+  "constraints": [
+    "The portfolio is entirely static on the frontend — no backend data storage or API calls needed for portfolio content.",
+    "All personal information provided by the user must be displayed exactly as given — do not alter names, contact details, or descriptions.",
+    "Color palette must be pink-dominant; do not default to blue or purple as primary colors."
+  ],
+  "nonGoals": [
+    "No contact form submission or backend email handling.",
+    "No user authentication or login.",
+    "No blog or dynamic content management.",
+    "No multi-page routing — single-page layout only."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Soft abstract pink gradient background with subtle floral or geometric patterns for a hero banner section (hero-bg.dim_1440x600.png)",
+      "Circular avatar placeholder with stylized initials 'DS' on a rose-pink gradient background with a light floral accent (avatar-placeholder.dim_200x200.png)"
+    ],
+    "edits": []
+  }
+}
